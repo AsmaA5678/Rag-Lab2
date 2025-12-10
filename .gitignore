@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# Vector database
+vectordb/
+
+# Chunks
+chunks/
+
+# PDFs (too large for git)
+data/*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
